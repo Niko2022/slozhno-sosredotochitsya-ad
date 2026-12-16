@@ -1,4 +1,18 @@
 /*
-  Переменные для вашего проекта
-  и их переопределение под различные устройства
+  Переменные проекта.
+  Значения по умолчанию соответствуют тёмной теме.
 */
+
+:root {
+  --page-bg-color: #000028;
+  --text-color: #f1b2ce;
+  --accent-color: #ff0070;
+  --title-color: #db00ff;
+  --highlight-color: #000028;
+  --control-color: #ff0070;
+  --control-hover-color: #ff007040;
+  --title-shadow-wide: #ff0070;
+  --page-bg-image: url("../images/cover-image-dark.png");
+  --rec-display: inline-flex;
+  --font-family: "IBM Plex Mono", monospace;
+}
